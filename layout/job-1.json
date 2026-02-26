@@ -1,0 +1,29 @@
+{
+  "canvas": { "width": 1400, "height": 1400 },
+  "root": {
+    "type": "frame",
+    "name": "Root",
+    "children": [
+      {
+        "type": "text",
+        "name": "Headline",
+        "x": 80,
+        "y": 80,
+        "text": "Hello from layout_json_url",
+        "fontSize": 48,
+        "fill": "#111111",
+        "fontName": { "family": "Inter", "style": "Regular" }
+      },
+      {
+        "type": "rect",
+        "name": "Hero block",
+        "x": 80,
+        "y": 180,
+        "width": 900,
+        "height": 500,
+        "fill": "#E6E6E6",
+        "radius": 24
+      }
+    ]
+  }
+}
